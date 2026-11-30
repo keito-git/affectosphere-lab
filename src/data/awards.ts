@@ -30,6 +30,13 @@ export type AwardGroup = {
 
 const _rawResearch: Award[] = [
   {
+    title: "マーサージャパン 人と仕事の未来研究所 第3回懸賞論文",
+    rank: "優秀賞",
+    date: "2026-11-30",
+    paperTitle: "開示は職場を動かしたか―女性の活躍推進企業データベース3万社パネルが示す「三つの断絶」と説明責任型開示への転換―",
+    paperAuthors: "井下 敬翔",
+  },
+  {
     title: "日本貨物鉄道株式会社 第26回貨物鉄道論文賞",
     rank: "最優秀賞",
     date: "2026-11-18",

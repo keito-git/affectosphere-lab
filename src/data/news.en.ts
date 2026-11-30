@@ -23,6 +23,23 @@ export type NewsItem = {
 // All news items in reverse-chronological order.  Add new items at the top.
 export const allNews: NewsItem[] = [
   {
+    date: "2026-11-30",
+    label: "Award",
+    body: "Inoshita received an Excellence Award in the 3rd Prize Essay Contest of Mercer Japan's Institute for the Future of People and Work.",
+    slug: "20261130-mercer-prize-essay",
+    title: "Excellence Award in Mercer Japan's 3rd Prize Essay Contest",
+    summary:
+      "Inoshita's paper received an Excellence Award in the 3rd Prize Essay Contest hosted by Mercer Japan's Institute for the Future of People and Work. No Grand Prize was awarded, and two papers received the Excellence Award. The paper asks where the path from disclosing gender pay gaps to changing corporate behavior breaks down. It links three snapshots of the Ministry of Health, Labour and Welfare's database on women's participation into a panel of 31,352 firms and analyzes about 10,000 explanatory statements. A difference-in-differences analysis detected no change in the share of women in management attributable to the disclosure mandate. Publicly reported indicators explained 18.9% of the differences between firms, and 1.1% of firms stated a numerical target with a deadline. The paper proposes a phased shift to accountability-based disclosure, which asks for a breakdown of the gap and a time-bound corrective plan.",
+    entries: [
+      {
+        title: "Did Disclosure Change the Workplace? Three Disconnects Revealed by a 30,000-Firm Panel from the Database on Promotion of Women's Participation, and a Shift to Accountability-Based Disclosure (in Japanese)",
+        authors: "Keito Inoshita",
+        venue: "3rd Prize Essay Contest (Institute for the Future of People and Work, Mercer Japan)",
+      },
+    ],
+    links: [{ label: "Results (Mercer Japan, in Japanese)", url: "https://www.mercer.com/ja-jp/insights/future-of-work-institute/3rd-prize-article-contest-result/" }],
+  },
+  {
     date: "2026-11-24",
     label: "Paper",
     body: "Inoshita's single-author paper was accepted to Knowledge-Based Systems (IF 8.0).",

@@ -30,6 +30,13 @@ export type AwardGroup = {
 
 const _rawResearch: Award[] = [
   {
+    title: "Mercer Japan, Institute for the Future of People and Work, 3rd Prize Essay Contest",
+    rank: "Excellence Award",
+    date: "2026-11-30",
+    paperTitle: "Did Disclosure Change the Workplace? Three Disconnects Revealed by a 30,000-Firm Panel from the Database on Promotion of Women's Participation, and a Shift to Accountability-Based Disclosure (in Japanese)",
+    paperAuthors: "Keito Inoshita",
+  },
+  {
     title: "Japan Freight Railway Company, 26th Freight Railway Paper Award",
     rank: "Grand Prize",
     date: "2026-11-18",
