@@ -32,6 +32,23 @@ export type NewsItem = {
 // All news items in reverse-chronological order.  Add new items at the top.
 export const allNews: NewsItem[] = [
   {
+    date: "2026-12-10",
+    label: "論文",
+    body: "井下の筆頭論文が Information Processing & Management（IF 8.1）に採択されました。",
+    slug: "20261210-ipm-dominant-language-prior",
+    title: "井下の筆頭論文が Information Processing & Management に採択",
+    entries: [
+      {
+        title:
+          "Large Language Models Pull Low-Resource Emotion toward a Dominant-Language Prior",
+        authors: "Keito Inoshita, Lisa Shimazu",
+        venue: "Information Processing & Management (Elsevier, IF 8.1, Q1, SJR 1.845)",
+        summary:
+          "低リソース言語の感情データを作るために、大規模言語モデル（LLM）を注釈者として使う方法が急速に広がっているが、LLMは事前学習で身につけた高リソース言語の感情の分布を持ち込むおそれがある。この引き寄せはこれまで定性的にしか観察されておらず、その向きと大きさを反証可能な形で測る枠組みはなかった。本研究は、全体の乖離、英語への翻訳を経由することで生じる翻訳調の成分、高リソース言語の感情の事前分布へ引き寄せられる漏洩の成分、母語話者の分布の集中度、の4つの相補的な指標からなる監査の枠組みを提案し、漏洩が高リソース言語の事前分布の方向へ系統的に偏っているかを方向つきの並べ替え検定で調べた。7つのオープンウェイトLLMと最大23言語で、すべてのモデルに系統的な漏洩が確認され、複数の参照分布でも再現し、言語の違いに固有に結びついていた。漏洩は個々の注釈の誤りによって生じ、母語話者の注釈者全員の判断が一致するテキストでも残った。英語と英語以外の高リソース言語のどちらの方向への漏洩かは統計的に区別できなかったため、高リソース言語に共通する感情の傾向への引き寄せであり、その源として最も可能性が高いのは英語であると解釈した。言語のリソース量との関係は3つの参照コーパスのうち1つでのみ見られ、その言語の例文を示して抑える方法の効果は限定的でモデルによって異なった。以上から、推論の精度とモデルの規模を注釈の質に影響しうる交絡要因として報告すること、偏りの除去そのものも監査の対象にすること、LLMで低リソース言語の感情データを作る際には漏洩の測定と偏り除去の検証を組み込むことを提言した。",
+      },
+    ],
+  },
+  {
     date: "2026-11-30",
     label: "受賞",
     body: "井下が マーサージャパン 人と仕事の未来研究所 第3回懸賞論文 にて優秀賞を受賞しました。",

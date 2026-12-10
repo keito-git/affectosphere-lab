@@ -23,6 +23,23 @@ export type NewsItem = {
 // All news items in reverse-chronological order.  Add new items at the top.
 export const allNews: NewsItem[] = [
   {
+    date: "2026-12-10",
+    label: "Paper",
+    body: "Inoshita's first-author paper was accepted to Information Processing & Management (IF 8.1).",
+    slug: "20261210-ipm-dominant-language-prior",
+    title: "First-author paper accepted to Information Processing & Management",
+    entries: [
+      {
+        title:
+          "Large Language Models Pull Low-Resource Emotion toward a Dominant-Language Prior",
+        authors: "Keito Inoshita, Lisa Shimazu",
+        venue: "Information Processing & Management (Elsevier, IF 8.1, Q1, SJR 1.845)",
+        summary:
+          "Using large language models (LLMs) as annotators to build emotion resources for low-resource languages is spreading rapidly, but an LLM can import the emotional distribution of high-resource languages acquired during pretraining. This pull has been observed only qualitatively, with no framework that measures its direction and magnitude in a falsifiable way. We propose an audit framework with four complementary measures: a total divergence, a translationese component induced by passing through English translation, a leakage component reflecting the pull toward the high-resource emotional prior, and the concentration of the native distribution. A directional permutation test assesses whether the leakage is systematically biased toward the high-resource prior. Across seven open-weight LLMs and up to 23 languages, systematic leakage is confirmed for every model, reproduced under multiple reference distributions, and specifically tied to language identity. It is carried by individual annotation errors and persists on texts on which all native annotators agree. The leakage cannot be statistically separated between the English and non-English high-resource directions, so we interpret it as a pull toward the profile shared by high-resource languages, with English the most likely source. Its relation to resource level appears under only one of three reference corpora, and suppression by in-language exemplar anchoring is limited and model dependent. We conclude that inference precision and model scale must be reported as potential confounders of annotation quality, that de-biasing must itself be an audit target, and that leakage measurement and de-biasing verification should be built into LLM-based construction of low-resource emotion resources.",
+      },
+    ],
+  },
+  {
     date: "2026-11-30",
     label: "Award",
     body: "Inoshita received an Excellence Award in the 3rd Prize Essay Contest of Mercer Japan's Institute for the Future of People and Work.",

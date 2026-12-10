@@ -81,6 +81,21 @@ export const kindOrder: PublicationKind[] = [
 // keep entries grouped by kind here without breaking display order.
 const rawPublications: Publication[] = [
   {
+    slug: "inoshita-dominant-language-prior-ipm-2026",
+    title:
+      "Large Language Models Pull Low-Resource Emotion toward a Dominant-Language Prior",
+    venue: "Information Processing & Management",
+    date: "2026-12-10",
+    year: 2026,
+    authors: "Keito Inoshita, Lisa Shimazu",
+    kind: "journal-international",
+    firstAuthor: true,
+    reviewed: true,
+    status: "Accepted, to appear",
+    impact: "IF 8.1",
+    sjr: "Q1",
+  },
+  {
     slug: "inoshita-ace-net-kbs-2026",
     title:
       "ACE-Net: Diagnosing Learned Deep Prior Injection for Fine-Grained Emotion Recognition in Under-Determined Texts",
