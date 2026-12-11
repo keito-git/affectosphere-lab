@@ -23,6 +23,24 @@ export type NewsItem = {
 // All news items in reverse-chronological order.  Add new items at the top.
 export const allNews: NewsItem[] = [
   {
+    date: "2026-12-11",
+    label: "Paper",
+    body: "Inoshita's first-author paper was accepted to Applied Intelligence (IF 3.5).",
+    slug: "20261211-applied-intelligence-milt",
+    title: "First-author paper accepted to Applied Intelligence",
+    entries: [
+      {
+        title:
+          "MiLT: A Model-in-the-Loop Pipeline for Labeling and Uncertainty Triage in Night Camera-Trap Wildlife Monitoring",
+        authors: "Keito Inoshita, Kohei Hisayama, Haruto Sugeno, Kota Nojiri",
+        venue: "Applied Intelligence (Springer, IF 3.5, Q2, SJR 0.889)",
+        summary:
+          "Crop and forest damage caused by sika deer (Cervus nippon), wild boar (Sus scrofa), and Japanese macaque (Macaca fuscata) poses a persistent socio-economic challenge in satoyama agroforestry landscapes. Camera traps enable scalable monitoring, but expert annotation time is scarce and classifiers degrade under domain shift. Existing studies usually address semi-automatic labeling, review prioritization, and ecological output fidelity as separate problems. We present Model-in-the-Loop Uncertainty-aware Labeling and Triage (MiLT), an applied workflow and evaluation framework that chains established components: BioCLIP embedding-based clustering, stratified seed confirmation, logistic-regression auto-labeling, and confidence-ordered review. We evaluated MiLT on expert-verified night-infrared crops from the SatoyamaCT benchmark and obtained three main findings. First, a blinded audit by two annotators found auto-label error rates of 0.39% and 1.15% among crops with confidence of at least 0.9, which supports focusing review on lower-confidence crops of common species. Too few rare-species crops reached this band to support the same conclusion for them. Second, confidence ordering recovered accuracy and species-composition fidelity more efficiently than random ordering and Coreset. Compared with BADGE, it ranged from slightly worse to better, depending on the backbone and on retraining. Third, Rare-Class Targeted Acquisition (RCTA), an operational heuristic that sums the probability assigned to a predefined rare-class set, raised the share of identified rare species reviewed at a 10% budget from 22.5% to 44.2% with BioCLIP and from 22.5% to 80.7% with DINOv2. This gain reduced overall accuracy efficiency under BioCLIP and depended on a correct common-species list at a new site. MiLT thus offers a lightweight and auditable workflow for wildlife monitoring without large-scale GPU fine-tuning.",
+      },
+    ],
+    links: [{ label: "Code (GitHub)", url: "https://github.com/keito-git/milt-pipeline" }],
+  },
+  {
     date: "2026-12-10",
     label: "Paper",
     body: "Inoshita's first-author paper was accepted to Information Processing & Management (IF 8.1).",

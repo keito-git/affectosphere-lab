@@ -81,6 +81,21 @@ export const kindOrder: PublicationKind[] = [
 // keep entries grouped by kind here without breaking display order.
 const rawPublications: Publication[] = [
   {
+    slug: "inoshita-milt-applied-intelligence-2026",
+    title:
+      "MiLT: A Model-in-the-Loop Pipeline for Labeling and Uncertainty Triage in Night Camera-Trap Wildlife Monitoring",
+    venue: "Applied Intelligence",
+    date: "2026-12-11",
+    year: 2026,
+    authors: "Keito Inoshita, Kohei Hisayama, Haruto Sugeno, Kota Nojiri",
+    kind: "journal-international",
+    firstAuthor: true,
+    reviewed: true,
+    status: "Accepted, to appear",
+    impact: "IF 3.5",
+    sjr: "Q2",
+  },
+  {
     slug: "inoshita-dominant-language-prior-ipm-2026",
     title:
       "Large Language Models Pull Low-Resource Emotion toward a Dominant-Language Prior",

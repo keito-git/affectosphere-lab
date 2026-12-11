@@ -32,6 +32,24 @@ export type NewsItem = {
 // All news items in reverse-chronological order.  Add new items at the top.
 export const allNews: NewsItem[] = [
   {
+    date: "2026-12-11",
+    label: "論文",
+    body: "井下の筆頭論文が Applied Intelligence（IF 3.5）に採択されました。",
+    slug: "20261211-applied-intelligence-milt",
+    title: "井下の筆頭論文が Applied Intelligence に採択",
+    entries: [
+      {
+        title:
+          "MiLT: A Model-in-the-Loop Pipeline for Labeling and Uncertainty Triage in Night Camera-Trap Wildlife Monitoring",
+        authors: "Keito Inoshita, Kohei Hisayama, Haruto Sugeno, Kota Nojiri",
+        venue: "Applied Intelligence (Springer, IF 3.5, Q2, SJR 0.889)",
+        summary:
+          "里山の農林業景観では、ニホンジカ（Cervus nippon）、イノシシ（Sus scrofa）、ニホンザル（Macaca fuscata）による農林業被害が、社会経済上の課題として続いている。カメラトラップを使えば広い範囲を監視できるが、専門家が注釈に割ける時間は限られ、分類器は撮影条件の違い（ドメインシフト）で性能が落ちる。既存研究は、半自動のラベル付け、確認の優先順位付け、生態学的な出力の忠実さを、たいてい別々の問題として扱ってきた。本研究は、BioCLIPの埋め込みによるクラスタリング、層別したシードの確認、ロジスティック回帰による自動ラベル付け、確信度の順に並べた確認という既存の部品をつないだ、応用ワークフローと評価の枠組み MiLT（Model-in-the-Loop Uncertainty-aware Labeling and Triage）を提案する。専門家が確認した SatoyamaCT ベンチマークの夜間赤外画像の切り出しで評価し、3つの主な結果を得た。第一に、2名の注釈者による盲検の監査で、確信度0.9以上の切り出しの自動ラベルの誤り率は0.39%と1.15%であり、確認を普通種の確信度の低い切り出しに絞る運用を支持した。ただし、希少種はこの範囲に入る切り出しが少なく、同じ結論は出せなかった。第二に、確信度の順に確認すると、ランダムな順やCoresetよりも効率よく精度と種構成の忠実さを回復できた。BADGEと比べると、バックボーンと再学習の有無によって、わずかに劣る場合から上回る場合まであった。第三に、あらかじめ決めた希少種の集合に割り当てた確率の和を使う運用上のヒューリスティック RCTA（Rare-Class Targeted Acquisition）により、確認の予算10%で確認できた希少種の割合が、BioCLIPでは22.5%から44.2%へ、DINOv2では22.5%から80.7%へ上がった。この改善は、BioCLIPでは全体の精度の効率を下げ、新しい地点では普通種のリストが正しいことに依存した。MiLT は、大規模なGPUでの微調整なしに使える、軽量で監査可能な野生動物モニタリングのワークフローである。",
+      },
+    ],
+    links: [{ label: "コード（GitHub）", url: "https://github.com/keito-git/milt-pipeline" }],
+  },
+  {
     date: "2026-12-10",
     label: "論文",
     body: "井下の筆頭論文が Information Processing & Management（IF 8.1）に採択されました。",
