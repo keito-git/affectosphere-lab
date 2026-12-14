@@ -23,6 +23,46 @@ export type NewsItem = {
 // All news items in reverse-chronological order.  Add new items at the top.
 export const allNews: NewsItem[] = [
   {
+    date: "2026-12-14",
+    label: "Lab",
+    body: "Call for presentations: the JSAI2027 special track on AI as the subject of emotion (STH5), proposed by Inoshita and Takato Ueno (Shiga University).",
+    slug: "20261214-jsai2027-special-track-sth5",
+    title: "Call for presentations: JSAI2027 special track on AI as the subject of emotion",
+    summary:
+      "A special track proposed by Keito Inoshita (Kansai University) and Takato Ueno (Shiga University) has been accepted for JSAI2027, the 41st Annual Conference of the Japanese Society for Artificial Intelligence. The track is STH5, 「感情の主体としてのAI：AIの感情を作る・読み解く・評価する」 (our translation: AI as the Subject of Emotion: Creating, Interpreting, and Evaluating AI Emotions). We invite presentations to this track. Applications close on February 3, 2027, at 14:00 JST.",
+    entries: [
+      {
+        venue: "Scope",
+        title: "Treating AI as the subject of emotion",
+        summary:
+          "Research on emotion AI has centered on recognizing and estimating human emotions. With the development of large language models and AI agents, new questions have emerged: whether AI itself has internal states that correspond to emotions, and how such states affect reasoning and decision-making. This track brings together research that treats AI as the subject of emotion. It does not assume that AI has subjective experience, and it welcomes views ranging from computational and functional to skeptical.",
+      },
+      {
+        venue: "Topics",
+        title: "Creating, interpreting, and evaluating",
+        summary:
+          "We invite research on (1) the design of emotional states and functions, (2) the understanding of internal representations and emotion structures, and (3) evaluation methods, social impact, and ethical and philosophical issues. Keywords are emotions of AI, computational models of emotion, internal representations and interpretability of LLMs, comparison of emotion structures between humans and AI, and evaluation and ethics of emotion AI. Work from any field is welcome, including machine learning, natural language processing, cognitive science, psychology, and philosophy.",
+      },
+      {
+        venue: "How to apply",
+        title: "December 22, 2026 to February 3, 2027, 14:00 JST",
+        summary:
+          "Apply through the conference submission site (Confit), choose the Special Track category, and select STH5. Papers are 2 to 4 pages, in Japanese or English, and are due on February 17, 2027, at 14:00 JST. Presentations are oral (in person or online) or poster (in person), and the formats may change depending on the number of submissions. Each person may present one paper, with no limit on co-authorship. Notification is scheduled for March 17, 2027.",
+      },
+      {
+        venue: "Conference",
+        title: "June 8 to 11, 2027, Dejima Messe Nagasaki and online",
+        summary:
+          "Please see the conference website for registration fees, presentation fees, and the paper format.",
+      },
+    ],
+    links: [
+      { label: "Special track STH5 (JSAI2027, in Japanese)", url: "https://conf.ai-gakkai.or.jp/jsai2027/st/#STH5" },
+      { label: "Call for papers (JSAI2027, in Japanese)", url: "https://conf.ai-gakkai.or.jp/jsai2027/cfp/" },
+      { label: "Important dates (JSAI2027, in Japanese)", url: "https://conf.ai-gakkai.or.jp/jsai2027/important-dates/" },
+    ],
+  },
+  {
     date: "2026-12-11",
     label: "Paper",
     body: "Inoshita's first-author paper was accepted to Applied Intelligence (IF 3.5).",
