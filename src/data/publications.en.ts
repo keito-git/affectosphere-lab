@@ -81,6 +81,21 @@ export const kindOrder: PublicationKind[] = [
 // keep entries grouped by kind here without breaking display order.
 const rawPublications: Publication[] = [
   {
+    slug: "inoshita-disagreement-irony-kbs-2026",
+    title:
+      "Disagreement-Aware Uncertainty Detection for Large Language Model Oriented Irony Recognition",
+    venue: "Knowledge-Based Systems",
+    date: "2026-12-15",
+    year: 2026,
+    authors: "Keito Inoshita, Takato Ueno, Xiaokang Zhou, Katsutoshi Yada",
+    kind: "journal-international",
+    firstAuthor: true,
+    reviewed: true,
+    status: "Accepted, to appear",
+    impact: "IF 8.0",
+    sjr: "Q1",
+  },
+  {
     slug: "inoshita-milt-applied-intelligence-2026",
     title:
       "MiLT: A Model-in-the-Loop Pipeline for Labeling and Uncertainty Triage in Night Camera-Trap Wildlife Monitoring",

@@ -32,6 +32,24 @@ export type NewsItem = {
 // All news items in reverse-chronological order.  Add new items at the top.
 export const allNews: NewsItem[] = [
   {
+    date: "2026-12-15",
+    label: "論文",
+    body: "井下の筆頭論文が Knowledge-Based Systems（IF 8.0）に採択されました。",
+    slug: "20261215-kbs-disagreement-irony",
+    title: "井下の筆頭論文が Knowledge-Based Systems に採択",
+    entries: [
+      {
+        title:
+          "Disagreement-Aware Uncertainty Detection for Large Language Model Oriented Irony Recognition",
+        authors: "Keito Inoshita, Takato Ueno, Xiaokang Zhou, Katsutoshi Yada",
+        venue: "Knowledge-Based Systems (Elsevier, IF 8.0, Q1, SJR 1.753)",
+        summary:
+          "大規模言語モデルは、人によって判断が分かれる問題にも使われているが、モデルの不確実性の信号がこの判断の割れを反映しているかは分かっていない。本研究は、注釈者の判断の割れを偶然的不確実性（aleatoric）の操作的な代理とし、注釈者が一致する項目でのモデルの誤りを認識的不確実性（epistemic）の代理とする、注釈に基づく診断の枠組み CONTEST（CONtraction TEST）を提案する。CONTEST で、4つの最先端モデル、0.5Bから32BまでのQwen2.5、1Bから32BまでのOLMo-2を、5言語の6つの皮肉・アイロニーのコーパスで監査した。5つのコーパスはラベルについての判断の割れを記録し、Conversational Sarcasm Corpus（CSC）は段階的な強さの評定のばらつきを記録している。第一に、単一モデルの不確実性の信号は、注釈者の判断の割れと弱くしか対応しない。第二に、Qwen2.5を大きくすると、ラベルの割れを記録した5つのコーパスすべてとCSCで、判断が割れる項目よりも一致する項目のほうで balanced accuracy が大きく上がる。この差のある縮約は、層の分け方、比較するモデルの両端、シード、プロンプトの言語を変えても保たれる。正解ラベルのノイズによる帰無モデルはその28.3%から91.4%を説明し、それを超える部分は4つのコーパスで有意だったが、ドイツ語とイタリア語のコーパスでは有意でなかった。OLMo-2 での再現は部分的だった。OLMo-2 は「No」と答える偏りが強く、balanced accuracy での効果は0.023〜0.106にとどまったが、しきい値によらない AUROC 版では5つのコーパスで0.143〜0.344だった。第三に、同じ系列の2つの小さなモデルの差は、大きなモデルが正す誤りを見分ける。その全項目での AUROC は6つのコーパスすべてで偶然を上回った。ただし CSC では、小さなモデルの誤りの中では向きが逆になった。ラベルを使わない信号でコストと精度のカスケードを改善できたものはなかったため、この縮約のプローブはルーティングの規則ではなく診断として位置づける。",
+      },
+    ],
+    links: [{ label: "コード（GitHub）", url: "https://github.com/keito-git/contest-sarcasm-uncertainty" }],
+  },
+  {
     date: "2026-12-14",
     label: "ラボ",
     body: "井下と上野孝斗さん（滋賀大学）が提案した JSAI2027 のスペシャルトラック「感情の主体としてのAI」（STH5）で、発表を募集します。",

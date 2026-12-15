@@ -23,6 +23,24 @@ export type NewsItem = {
 // All news items in reverse-chronological order.  Add new items at the top.
 export const allNews: NewsItem[] = [
   {
+    date: "2026-12-15",
+    label: "Paper",
+    body: "Inoshita's first-author paper was accepted to Knowledge-Based Systems (IF 8.0).",
+    slug: "20261215-kbs-disagreement-irony",
+    title: "First-author paper accepted to Knowledge-Based Systems",
+    entries: [
+      {
+        title:
+          "Disagreement-Aware Uncertainty Detection for Large Language Model Oriented Irony Recognition",
+        authors: "Keito Inoshita, Takato Ueno, Xiaokang Zhou, Katsutoshi Yada",
+        venue: "Knowledge-Based Systems (Elsevier, IF 8.0, Q1, SJR 1.753)",
+        summary:
+          "Large language models are used for judgments on which people disagree, yet it is unclear whether their uncertainty signals reflect this disagreement. We propose CONTEST (CONtraction TEST), an annotation-grounded diagnostic framework that treats annotator disagreement as an operational proxy for aleatoric uncertainty and model errors on consensus items as a proxy for epistemic uncertainty. CONTEST audits four frontier models, Qwen2.5 from 0.5B to 32B, and OLMo-2 from 1B to 32B on six sarcasm and irony corpora in five languages. Five corpora record disagreement about the label, and the Conversational Sarcasm Corpus (CSC) records the spread of graded intensity ratings. First, single-model uncertainty signals align only weakly with annotator disagreement. Second, scaling Qwen2.5 improves balanced accuracy more on consensus items than on contested items on all five label-disagreement corpora and on CSC. This differential contraction is robust to the stratification, endpoints, seeds, and prompt language. A reference-label-noise null explains 28.3% to 91.4% of it, and the excess is significant on four corpora, but not on the German and Italian ones. OLMo-2 replicates the effect only partially. Its strong \"No\" bias limits the balanced-accuracy effect to 0.023–0.106, whereas a threshold-free AUROC variant gives 0.143–0.344 on five corpora. Third, the difference between two small models of one family identifies the errors that a larger model corrects. Its all-item AUROC exceeds chance on all six corpora. On CSC, it is reversed among small-model errors. This contraction probe is a diagnostic, not a routing rule, because no label-free signal improved a cost-accuracy cascade.",
+      },
+    ],
+    links: [{ label: "Code (GitHub)", url: "https://github.com/keito-git/contest-sarcasm-uncertainty" }],
+  },
+  {
     date: "2026-12-14",
     label: "Lab",
     body: "Call for presentations: the JSAI2027 special track on AI as the subject of emotion (STH5), proposed by Inoshita and Takato Ueno (Shiga University).",
