@@ -92,7 +92,7 @@ const rawPublications: Publication[] = [
     firstAuthor: true,
     reviewed: true,
     status: "Accepted, to appear",
-    impact: "IF 2.8",
+    impact: "IF 2.1",
     sjr: "Q2",
   },
   {

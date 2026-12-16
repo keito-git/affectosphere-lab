@@ -34,7 +34,7 @@ export const allNews: NewsItem[] = [
   {
     date: "2026-12-16",
     label: "論文",
-    body: "井下の単著論文が New Generation Computing（IF 2.8）に採択されました。",
+    body: "井下の単著論文が New Generation Computing（IF 2.1）に採択されました。",
     slug: "20261216-ngc-cdira",
     title: "井下の単著論文が New Generation Computing に採択",
     entries: [
@@ -42,7 +42,7 @@ export const allNews: NewsItem[] = [
         title:
           "C-DIRA: Computationally Efficient Dynamic ROI Routing and Domain-Invariant Adversarial Learning for Lightweight Driver Behavior Recognition",
         authors: "Keito Inoshita",
-        venue: "New Generation Computing (Springer, IF 2.8, Q2)",
+        venue: "New Generation Computing (Springer, IF 2.1, Q2, SJR 0.600)",
         summary:
           "車内カメラから運転者の脇見・ながら運転などの行動を認識することは交通事故の防止に重要であり、計算資源の限られた車載機器で動く軽量なモデルが求められる。しかし、局所的な手がかりを使う既存手法は外部の検出器を動かすため計算量が増え、運転者ごとの違いへの対応には運転者IDの注釈が必要とされてきた。また、広く使われている画像単位の評価は、未見の運転者に対する性能を過大評価するおそれがある。本研究は、軽量バックボーンの特徴マップを再利用する条件付きの注目領域（ROI）経路と、クラスタリングで得た擬似ドメインを用いる敵対学習を統合した運転者行動認識モデル C-DIRA を提案する。State Farm データセットで運転者を分けた評価と、外部データセット 3MDAD での評価を行い、11の比較手法、統計検定、CPUでの計測と比べた。画像単位の評価では多くのモデルの正解率が0.989〜0.997に集中するのに対し、運転者を分けた評価では0.636〜0.890に広がった。C-DIRA は比較したモデルの中で最も低い水準の61.2M FLOPsと、8ビット量子化でのCPU遅延1.24 msを達成し、正解率は単一バックボーンと同等を保った。さらに C-DIRA は、同じバックボーン単体と比べて JPEG 圧縮下で0.062、3MDAD で0.027高い正解率を示し、これらの改善は ROI 経路を計算しない全体分類器の段階ですでに得られていた。経路の選び方の比較からは、学習したルーティングヘッドよりも確信度に基づく基準のほうが有効であることも分かった。これらの結果は、推論コストを増やさずに圧縮への頑健性と外部データへの汎化を高められること、そして条件付き計算の性能では ROI 経路に回す画像の選び方が鍵になることを示している。",
       },
