@@ -191,6 +191,7 @@ export const publicationStage: Record<string, StageId> = {
   "kansei-kogaku-2025": "perception",
   "ipsj-nl-2025": "perception",
   "c-dira-2025": "perception",
+  "inoshita-cdira-ngc-2026": "perception",
   "ieee-ithings-2024": "perception",
 
   // --- Human affect --------------------------------------------------------
@@ -321,6 +322,7 @@ export const publicationDomain: Record<string, string> = {
   "ipsj-ch-ueno-2025": "emotion-recognition",
   "ipsj-nl-2025": "emotion-recognition",
   "c-dira-2025": "emotion-recognition",
+  "inoshita-cdira-ngc-2026": "emotion-recognition",
   "ieee-ithings-2024": "emotion-recognition",
 
   // CAIと人間のインタラクション

@@ -23,6 +23,23 @@ export type NewsItem = {
 // All news items in reverse-chronological order.  Add new items at the top.
 export const allNews: NewsItem[] = [
   {
+    date: "2026-12-16",
+    label: "Paper",
+    body: "Inoshita's single-author paper was accepted to New Generation Computing (IF 2.8).",
+    slug: "20261216-ngc-cdira",
+    title: "Single-author paper accepted to New Generation Computing",
+    entries: [
+      {
+        title:
+          "C-DIRA: Computationally Efficient Dynamic ROI Routing and Domain-Invariant Adversarial Learning for Lightweight Driver Behavior Recognition",
+        authors: "Keito Inoshita",
+        venue: "New Generation Computing (Springer, IF 2.8, Q2)",
+        summary:
+          "Recognizing distracted driver behaviors from in-vehicle cameras is important for preventing traffic crashes, and it requires lightweight models that run on resource-constrained in-vehicle devices. However, existing methods that exploit local cues increase computation by running external detectors, and handling inter-driver variation has typically required driver identity annotations. Moreover, the widely used image-level evaluation may overestimate performance on unseen drivers. In this study, we propose C-DIRA, a driver behavior recognition model that integrates a conditional region-of-interest path reusing the feature map of a lightweight backbone and adversarial learning with pseudo-domains obtained by clustering. The model is evaluated under a driver-disjoint protocol on the State Farm dataset and on the external 3MDAD dataset, with comparisons against eleven baseline methods, statistical tests, and CPU measurements. Under image-level evaluation, the accuracies of most models concentrate between 0.989 and 0.997, whereas under driver-disjoint evaluation they spread from 0.636 to 0.890. C-DIRA attains 61.2M FLOPs, the lowest level among the compared models, and a CPU latency of 1.24 ms with 8-bit quantization, while retaining accuracy comparable to its single-backbone counterpart. Furthermore, C-DIRA yields accuracies higher by 0.062 under JPEG compression and by 0.027 on 3MDAD than the same backbone alone, and these gains are already obtained by the global classifier without computing the region-of-interest path. A comparison of routing criteria also shows that confidence-based criteria are more effective than the learned routing head. These results indicate that robustness to compression and generalization to external data can be improved without increasing inference cost, and suggest that the selection of images for the region-of-interest path is key to the performance of conditional computation.",
+      },
+    ],
+  },
+  {
     date: "2026-12-15",
     label: "Paper",
     body: "Inoshita's first-author paper was accepted to Knowledge-Based Systems (IF 8.0).",

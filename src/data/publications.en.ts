@@ -81,6 +81,21 @@ export const kindOrder: PublicationKind[] = [
 // keep entries grouped by kind here without breaking display order.
 const rawPublications: Publication[] = [
   {
+    slug: "inoshita-cdira-ngc-2026",
+    title:
+      "C-DIRA: Computationally Efficient Dynamic ROI Routing and Domain-Invariant Adversarial Learning for Lightweight Driver Behavior Recognition",
+    venue: "New Generation Computing",
+    date: "2026-12-16",
+    year: 2026,
+    authors: "Keito Inoshita",
+    kind: "journal-international",
+    firstAuthor: true,
+    reviewed: true,
+    status: "Accepted, to appear",
+    impact: "IF 2.8",
+    sjr: "Q2",
+  },
+  {
     slug: "inoshita-disagreement-irony-kbs-2026",
     title:
       "Disagreement-Aware Uncertainty Detection for Large Language Model Oriented Irony Recognition",
