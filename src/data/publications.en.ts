@@ -81,6 +81,36 @@ export const kindOrder: PublicationKind[] = [
 // keep entries grouped by kind here without breaking display order.
 const rawPublications: Publication[] = [
   {
+    slug: "inoshita-agent-panel-aamas-2027",
+    title:
+      "When Is a Collection of Language Model Agents a Panel? Identity, Diversity and Fidelity in Subjective Multiagent Judgement",
+    venue: "AAMAS 2027",
+    date: "2026-12-22",
+    year: 2026,
+    authors: "Keito Inoshita, Takato Ueno",
+    kind: "international-conference",
+    firstAuthor: true,
+    reviewed: true,
+    status: "Accepted, to appear",
+    rank: "A",
+    acceptanceRate: "15.53%",
+  },
+  {
+    slug: "inoshita-expression-invariance-aamas-2027",
+    title:
+      "Expression Invariance in AI-Mediated Deliberation: Auditing Whether Intensely Voiced Claims Are Represented",
+    venue: "Findings of AAMAS 2027",
+    date: "2026-12-22",
+    year: 2026,
+    authors: "Keito Inoshita",
+    kind: "international-conference",
+    firstAuthor: true,
+    reviewed: true,
+    status: "Accepted, to appear",
+    rank: "A",
+    acceptanceRate: "18.67%",
+  },
+  {
     slug: "inoshita-cdira-ngc-2026",
     title:
       "C-DIRA: Computationally Efficient Dynamic ROI Routing and Domain-Invariant Adversarial Learning for Lightweight Driver Behavior Recognition",

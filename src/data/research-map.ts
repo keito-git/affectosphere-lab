@@ -230,6 +230,7 @@ export const publicationStage: Record<string, StageId> = {
 
   // --- Society -------------------------------------------------------------
   "inoshita-ai-homogenize-2026": "society",
+  "inoshita-expression-invariance-aamas-2027": "society",
   "inoshita-affective-silos-2026": "society",
   "inoshita-affective-sovereignty-2026": "society",
   "joho-chishiki-tourism-2025": "society",
@@ -243,6 +244,7 @@ export const publicationStage: Record<string, StageId> = {
   "inoshita-name-region-2026": "beyond",
   "inoshita-name-remind-2026": "beyond",
   "inoshita-free-anchors-2027": "beyond",
+  "inoshita-agent-panel-aamas-2027": "beyond",
   "inoshita-argument-rarity-2026": "beyond",
   "inoshita-argument-rarity-rmal-2026": "beyond",
   "yinoshita-kyotango-butyrate-2026": "beyond",
@@ -282,6 +284,7 @@ export const publicationStage: Record<string, StageId> = {
 export const publicationDomain: Record<string, string> = {
   // CAIの倫理と哲学
   "inoshita-ai-homogenize-2026": "ethics-philosophy",
+  "inoshita-expression-invariance-aamas-2027": "ethics-philosophy",
   "inoshita-affective-silos-2026": "ethics-philosophy",
   "inoshita-affective-sovereignty-2026": "ethics-philosophy",
   "showa-ikeda-2025": "ethics-philosophy",
@@ -346,6 +349,7 @@ export const publicationDomain: Record<string, string> = {
   "inoshita-name-region-2026": "other-ai-research",
   "inoshita-name-remind-2026": "other-ai-research",
   "inoshita-free-anchors-2027": "other-ai-research",
+  "inoshita-agent-panel-aamas-2027": "other-ai-research",
   "inoshita-argument-rarity-2026": "other-ai-research",
   "inoshita-argument-rarity-rmal-2026": "other-ai-research",
   "yinoshita-kyotango-butyrate-2026": "other-ai-research",

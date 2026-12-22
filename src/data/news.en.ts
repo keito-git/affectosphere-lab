@@ -23,6 +23,31 @@ export type NewsItem = {
 // All news items in reverse-chronological order.  Add new items at the top.
 export const allNews: NewsItem[] = [
   {
+    date: "2026-12-22",
+    label: "Paper",
+    body: "Two of Inoshita's first-author papers were accepted to AAMAS 2027 (one in the Proceedings and one in the Findings).",
+    slug: "20261222-aamas2027-two-papers",
+    title: "Two first-author papers accepted to AAMAS 2027",
+    entries: [
+      {
+        title:
+          "When Is a Collection of Language Model Agents a Panel? Identity, Diversity and Fidelity in Subjective Multiagent Judgement",
+        authors: "Keito Inoshita, Takato Ueno",
+        venue: "AAMAS 2027 Proceedings (CORE A, acceptance rate 15.53%)",
+        summary:
+          "Collections of language model outputs are increasingly assembled into panels and consumed as though they were panels of human annotators. On subjective tasks this cannot be checked in the usual way, because panel diagnostics are built on correlated errors and no correct answer exists. We introduce identity-diversity panel diagnostics, four measurements that require no ground truth and read every agent panel against a human panel labelling the same items under the same protocol: a judge main effect against a within-item permutation null, an effective panel size, an item-fidelity rate, and a rank correlation locating disagreement. Experiments on four corpora spanning emotion, offensiveness, inference and irony in nine languages, across six constructions and eight models, show that judge identity and panel diversity are separate properties and that prompting buys only the first. Repeated sampling carries no judge identity at all, invariantly across temperature, model family, prompt wording and corpus; persona conditioning creates it decisively; neither approaches human panel diversity. Diversity alone is in any case purchasable, an untuned 1.5B model attaining more of it than five people while labelling below the label marginal. One round of exchange makes matters worse, and whether it erases judge identity depends on how the round is worded rather than on communication itself. Only identities learned from annotator histories approach human diversity while remaining item-sensitive, and among panels that track the item, effective size predicts how much their disagreement is worth for routing annotation.",
+      },
+      {
+        title:
+          "Expression Invariance in AI-Mediated Deliberation: Auditing Whether Intensely Voiced Claims Are Represented",
+        authors: "Keito Inoshita",
+        venue: "Findings of AAMAS 2027 (acceptance rate 18.67%)",
+        summary:
+          "Language models now write the group statement of a deliberation, deciding whose points the group is said to hold. Representation guarantees for such mediators are stated over the content participants supply, so they cannot see a mediator that treats the same content differently depending on how intensely it is voiced, the bias democratic theory attributes to deliberative norms. We define expression invariance, a representational analogue of the invariance axioms of social choice, and prove that it is logically independent of justified representation, that normalising every opinion into one register enforces it exactly, and that this route buys invariance at a rate set by the content normalisation destroys. Auditing the axiom is constrained by its own counterfactual, since in the most intensely voiced opinions the affective wording carries propositions rather than decorating them, so we audit in two nested layers: an experiment on the opinions for which a content-preserving rewrite can be built, and an observational estimate over the whole corpus, inside which that experiment sits. On 2,106 five-person deliberations from a deployed mediator, and on 384 paired comparisons under each of three backends, neither layer finds the penalty the worry predicts, and a placebo generated without the participant's own opinion matches it. Measuring where that counterfactual cannot be built delimits the support on which experimental audits of expression can operate.",
+      },
+    ],
+  },
+  {
     date: "2026-12-16",
     label: "Paper",
     body: "Inoshita's single-author paper was accepted to New Generation Computing (IF 2.1).",
