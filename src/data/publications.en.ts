@@ -81,6 +81,21 @@ export const kindOrder: PublicationKind[] = [
 // keep entries grouped by kind here without breaking display order.
 const rawPublications: Publication[] = [
   {
+    slug: "inoshita-noise-floor-transport-policy-2026",
+    title:
+      "Targets below the noise floor: detection limits in the ex-post evaluation of Japan's 2024 driver-hours regulation",
+    venue: "Transport Policy",
+    date: "2026-12-24",
+    year: 2026,
+    authors: "Keito Inoshita",
+    kind: "journal-international",
+    firstAuthor: true,
+    reviewed: true,
+    status: "Accepted, to appear",
+    impact: "IF 6.2",
+    sjr: "Q1",
+  },
+  {
     slug: "inoshita-agent-panel-aamas-2027",
     title:
       "When Is a Collection of Language Model Agents a Panel? Identity, Diversity and Fidelity in Subjective Multiagent Judgement",

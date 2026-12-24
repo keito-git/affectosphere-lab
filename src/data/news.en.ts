@@ -23,6 +23,23 @@ export type NewsItem = {
 // All news items in reverse-chronological order.  Add new items at the top.
 export const allNews: NewsItem[] = [
   {
+    date: "2026-12-24",
+    label: "Paper",
+    body: "Inoshita's single-author paper was accepted to Transport Policy (IF 6.2).",
+    slug: "20261224-transport-policy-noise-floor",
+    title: "Single-author paper accepted to Transport Policy",
+    entries: [
+      {
+        title:
+          "Targets below the noise floor: detection limits in the ex-post evaluation of Japan's 2024 driver-hours regulation",
+        authors: "Keito Inoshita",
+        venue: "Transport Policy (Elsevier, IF 6.2, Q1, SJR 1.435)",
+        summary:
+          "Ex-post evaluations of transport policy ask whether an intervention changed an outcome, but rarely whether the monitoring data could have detected a change of the size the policy promised. This study asks that prior question for Japan's April 2024 cap of 960 overtime hours a year on truck drivers. A government review projected a 14.2% loss of road freight capacity without countermeasures and assigned 10 million tonnes of the gap to rail and coastal shipping. Structural time-series counterfactuals are calibrated with placebo interventions, converted into the smallest change each indicator can resolve, and set against the magnitudes in the policy documents. Three findings follow. First, a loss of realised road throughput of the projected size did not occur. After calibration, commercial road tonnage resolves changes of 7.3%, about half the projected loss, and the verdict holds in all 34 robustness checks. This bounds lost throughput but cannot test the capacity projection, which volume statistics do not observe. Second, the modal-shift assumption cannot be verified as written. Its 10 million tonne increment is 2.9% of the rail and coastal aggregate and is not detectable in any check. Read as the 360 million tonne level the same table names, it is ruled out in 27 of 33 checks, but not after calibration, and most of that gap lies between the package's undated no-measures base and the estimated counterfactual. Third, the verifiability of a target is fixed when it is drafted: by its magnitude, its allocation across segments, the monitoring indicator, the horizon, and the specification and dating of its no-measures base.",
+      },
+    ],
+  },
+  {
     date: "2026-12-22",
     label: "Paper",
     body: "Two of Inoshita's first-author papers were accepted to AAMAS 2027 (one in the Proceedings and one in the Findings).",
