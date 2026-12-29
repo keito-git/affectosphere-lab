@@ -23,6 +23,41 @@ export type NewsItem = {
 // All news items in reverse-chronological order.  Add new items at the top.
 export const allNews: NewsItem[] = [
   {
+    date: "2026-12-29",
+    label: "Lab",
+    body: "Our research highlights of 2026: 15 international journal papers, 8 international conference papers and 4 awards.",
+    slug: "20261229-2026-year-in-review",
+    title: "Research highlights of 2026",
+    summary:
+      "This page summarizes the papers accepted or published in 2026 and the awards received this year. Fifteen papers appeared in or were accepted to international journals (12 as first author), and eight to international conferences (6 as first author). Four of the conference papers are at venues ranked A* or A in the CORE conference ranking. The impact factors of the journals carrying the first-author papers add up to 55.3. We thank all our collaborators.",
+    entries: [
+      {
+        venue: "International journals (12 first-author papers)",
+        title: "Transport Policy and others",
+        summary:
+          "Transport Policy (IF 6.2), Information Processing & Management (IF 8.1), Knowledge-Based Systems (IF 8.0, two papers), Applied Soft Computing (IF 7.8), AI & Society (IF 6.1), Research Methods in Applied Linguistics (IF 5.5), Applied Intelligence (IF 3.5), New Generation Computing (IF 2.1), Discover Artificial Intelligence, and International Journal of Activity and Behavior Computing (two papers).",
+      },
+      {
+        venue: "International journals (3 co-authored papers)",
+        title: "PLOS ONE and others",
+        summary:
+          "PLOS ONE (IF 2.8), Journal of Plankton Research (IF 2.0), and Journal of Ethnic Foods.",
+      },
+      {
+        venue: "International conferences (8 papers)",
+        title: "ICDM, WSDM, AAMAS and others",
+        summary:
+          "IEEE ICDM 2026 (CORE A*, acceptance rate 19.93%), WSDM 2027 (CORE A, 15.8%), AAMAS 2027 Proceedings (CORE A, 15.53%), Findings of AAMAS 2027 (18.67%), IEEE SocialCom 2026, IEEE ZINC 2026, and IEEE GCCE 2026 (two co-authored papers). WSDM 2027 and AAMAS 2027 accepted the papers in 2026 and take place in 2027.",
+      },
+      {
+        venue: "Awards (4)",
+        title: "Grand Prize, 26th Freight Railway Paper Award, and others",
+        summary:
+          "Grand Prize, 26th Freight Railway Paper Award (Japan Freight Railway Company); Excellence Award, 3rd Prize Essay Contest (Mercer Japan, Institute for the Future of People and Work); Student Award, GeoSciAI2026 (Meteorology Task); Grand Prize, AI Grand Prix (10th Workshop, Japan Society of Educational Information).",
+      },
+    ],
+  },
+  {
     date: "2026-12-24",
     label: "Paper",
     body: "Inoshita's single-author paper was accepted to Transport Policy (IF 6.2).",

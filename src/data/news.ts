@@ -32,6 +32,41 @@ export type NewsItem = {
 // All news items in reverse-chronological order.  Add new items at the top.
 export const allNews: NewsItem[] = [
   {
+    date: "2026-12-29",
+    label: "ラボ",
+    body: "2026年の研究実績をまとめました（国際ジャーナル15本、国際会議8本、受賞4件）。",
+    slug: "20261229-2026-year-in-review",
+    title: "2026年の研究実績",
+    summary:
+      "2026年に採択・掲載された論文と、受けた賞をまとめました。国際ジャーナルに15本（筆頭12本）、国際会議に8本（筆頭6本）の論文が採択・掲載されました。国際会議のうち4本は、国際的な会議ランキング CORE で A* または A に格付けされた会議です。筆頭論文を掲載したジャーナルのインパクトファクターの合計は55.3です。共同研究者のみなさま、ありがとうございました。",
+    entries: [
+      {
+        venue: "国際ジャーナル（筆頭12本）",
+        title: "Transport Policy ほか",
+        summary:
+          "Transport Policy（IF 6.2）、Information Processing & Management（IF 8.1）、Knowledge-Based Systems（IF 8.0）2本、Applied Soft Computing（IF 7.8）、AI & Society（IF 6.1）、Research Methods in Applied Linguistics（IF 5.5）、Applied Intelligence（IF 3.5）、New Generation Computing（IF 2.1）、Discover Artificial Intelligence、International Journal of Activity and Behavior Computing 2本。",
+      },
+      {
+        venue: "国際ジャーナル（共著3本）",
+        title: "PLOS ONE ほか",
+        summary:
+          "PLOS ONE（IF 2.8）、Journal of Plankton Research（IF 2.0）、Journal of Ethnic Foods。",
+      },
+      {
+        venue: "国際会議（8本）",
+        title: "ICDM・WSDM・AAMAS ほか",
+        summary:
+          "IEEE ICDM 2026（CORE A*、採択率 19.93%）、WSDM 2027（CORE A、採択率 15.8%）、AAMAS 2027 Proceedings（CORE A、採択率 15.53%）、Findings of AAMAS 2027（採択率 18.67%）、IEEE SocialCom 2026、IEEE ZINC 2026、IEEE GCCE 2026（共著2本）。WSDM 2027 と AAMAS 2027 は2026年に採択され、2027年に開催されます。",
+      },
+      {
+        venue: "受賞（4件）",
+        title: "第26回貨物鉄道論文賞 最優秀賞 ほか",
+        summary:
+          "日本貨物鉄道株式会社 第26回貨物鉄道論文賞 最優秀賞、マーサージャパン 人と仕事の未来研究所 第3回懸賞論文 優秀賞、GeoSciAI2026（気象課題）学生賞、AI Grand Prix（日本情報教育学会 第10回研究会）大賞。",
+      },
+    ],
+  },
+  {
     date: "2026-12-24",
     label: "論文",
     body: "井下の単著論文が Transport Policy（IF 6.2）に採択されました。",
